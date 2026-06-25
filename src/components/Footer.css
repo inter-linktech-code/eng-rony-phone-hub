@@ -1,0 +1,149 @@
+.footer {
+  background: linear-gradient(135deg, #0b1b3a, #111);
+  color: white;
+  padding: 80px 8% 30px;
+}
+
+/* GRID */
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.footer-box h2 {
+  color: var(--royal-blue);
+  margin-bottom: 15px;
+}
+
+.footer-box h3 {
+  color: var(--coffee-brown);
+  margin-bottom: 15px;
+}
+
+.footer-box p {
+  color: #ddd;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+/* ICONS */
+
+.footer-social {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.footer-social svg {
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: 0.3s;
+  color: white;
+}
+
+.footer-social svg:hover {
+  color: var(--coffee-brown);
+  transform: translateY(-3px);
+}
+
+/* BOTTOM */
+
+.footer-bottom {
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+/* POWERED LINK */
+
+.powered-link {
+  color: var(--coffee-brown);
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.powered-link:hover {
+  color: var(--royal-blue);
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}
+
+.footer-social {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.footer-social a {
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: rgba(255,255,255,0.08);
+  color: var(--white);
+
+  font-size: 1.2rem;
+
+  transition: var(--transition);
+}
+
+.footer-social a:hover {
+  background: var(--coffee-brown);
+  transform: translateY(-3px);
+}
+
+.footer-box a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.footer-box a:hover {
+  color: var(--coffee-light);
+}
+
+.powered-link {
+  color: var(--coffee-light);
+  font-weight: 600;
+}
+
+.powered-link:hover {
+  color: var(--royal-blue-light);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+}

@@ -1,0 +1,8 @@
+.product-details-page {
+  min-height: 70vh;
+  padding: 120px 8% 80px;
+}
+
+.product-details-page h1 {
+  color: var(--royal-blue);
+}

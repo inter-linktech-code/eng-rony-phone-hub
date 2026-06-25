@@ -1,0 +1,29 @@
+.orders-page {
+  padding: 20px;
+}
+
+.orders-page h2 {
+  color: #1e40af;
+  margin-bottom: 20px;
+}
+
+.orders-list {
+  display: grid;
+  gap: 15px;
+}
+
+.order-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.order-card ul {
+  margin-left: 20px;
+}
+
+.order-card select {
+  margin-top: 10px;
+  padding: 6px;
+}

@@ -1,0 +1,98 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+}
+
+.price {
+  color: #6f4e37;
+  font-weight: bold;
+}
+
+.card button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+  background: #1e40af;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #3b82f6;
+}
+
+/* STATUS */
+.status {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+.status.new {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status.sold {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.status.stock {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+
+.status.out {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+.admin-controls {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.admin-controls button {
+  flex: 1;
+  padding: 6px;
+  font-size: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.admin-controls button:first-child {
+  background: #2563eb;
+  color: white;
+}
+
+.admin-controls button:last-child {
+  background: #ef4444;
+  color: white;
+}
